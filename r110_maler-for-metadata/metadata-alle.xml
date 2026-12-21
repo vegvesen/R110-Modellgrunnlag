@@ -161,14 +161,71 @@
     <Registreringstidspunkt>Kontrollpunkter</Registreringstidspunkt>
   </Registrering>
 
-  
+  <!-- SOSI -->
+  <SOSI>
+    <!-- Tillatte verdier: Ikke_kontrollert, Kontrollert_godkjent, Kontrollert_ikke-godkjent -->
+    <!-- Er metadata utdatert? -->
+    <SOSI_9_metadataEtableringsDato>Kontrollert_godkjent</SOSI_9_metadataEtableringsDato>
+    <!-- Hvem har utarbeidet datasettet. -->
+    <SOSI_48_Kontaktpunkt>Kontrollert_godkjent</SOSI_48_Kontaktpunkt>
+    <!-- Har data riktig kvalitet? -->
+    <SOSI_57_datasettOpplosning>Kontrollert_godkjent</SOSI_57_datasettOpplosning>
+    <!-- Hvilket fagtema beskrives. -->
+    <SOSI_60_temakategori>Kontrollert_godkjent</SOSI_60_temakategori>
+    <!--  Datasettets dekningsgrad i prosjektområdet? -->
+    <SOSI_64_Utstrekning>Kontrollert_godkjent</SOSI_64_Utstrekning>
+    <!-- Er det restriksjoner på bruk av datasettet? -->
+    <SOSI_68_brukBegrensninger>Kontrollert_godkjent</SOSI_68_brukBegrensninger>
+    <!-- Er det restriksjoner på tilgang til datasettet? -->
+    <SOSI_70_tilgangRestriksjoner>Kontrollert_godkjent</SOSI_70_tilgangRestriksjoner>
+    <!--  Er det restriksjoner på brukere av datasettet? -->
+    <SOSI_71_brukerRestriksjoner>Kontrollert_godkjent</SOSI_71_brukerRestriksjoner>
+    <!-- Merknad: Er det arestriksjoner på bruk av datasettet? -->
+    <SOSI_72_andreRestriksjoner>Kontrollert_godkjent</SOSI_72_andreRestriksjoner>
+    <!-- Merknad: Er datasettet utdatert? -->
+    <SOSI_89_prosessDato_etablering>Kontrollert_godkjent</SOSI_89_prosessDato_etablering>
+    <!-- Merknad: Er datasettet utdatert? -->
+    <SOSI_300_publiseringsDato>Kontrollert_godkjent</SOSI_300_publiseringsDato>
+    <!-- Merknad: Datasettets dekningsgrad i prosjektområdet? -->
+    <SOSI_343_GeografiskAvgrensningBoks>Kontrollert_godkjent</SOSI_343_GeografiskAvgrensningBoks>
+    <!-- Merknad: Er data gyldige? -->
+    <SOSI_351_gyldighetTidsrom>Kontrollert_godkjent</SOSI_351_gyldighetTidsrom>
+  </SOSI>
+
   <Kvalitet>
   <!-- Kan brukes til å angi kvalitet på registrerte data eller grunnlagsmodeller, se R110 kapittel 3 og 4.2.1.3 -->
     <!-- Tillatte verdier: ≤+/- 2, +/- 3-6, +/- 6-20, +/-20-200. Enhet: cm -->
-    <Stedfestingsnoyaktighet>≤+/- 2 cm</Stedfestingsnoyaktighet>
+    <Stedfestingsnoyaktighet-grunnriss>≤+/- 2 cm</Stedfestingsnoyaktighet-grunnriss>
+    <!-- Tillatte verdier: ≤+/- 2, +/- 3-6, +/- 6-20, +/-20-200, HøydeAntatt. Enhet: cm -->
+    <Stedfestingsnoyaktighet-høyde>≤+/- 2 cm</Stedfestingsnoyaktighet-høyde>
     <!-- Tillatte verdier: 0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100. Enhet: % -->
     <Dekningsgrad>100</Dekningsgrad>
   </Kvalitet>
 
+ <Revisjon>
+   <!--Sluttdokumentasjon og «som utført» skal ikke ha metadata om revisjon -->
+    <!-- Tillatte verdier: A-Z -->
+    <Revisjonsbokstav>A</Revisjonsbokstav>
+    <!-- Beskriv revisjonen -->
+    <Beskrivelse>Eksempel på revisjon</Beskrivelse>
+    <!-- Navn på utførende -->
+    <Utfort_av>Personnavn</Utfort_av>
+    <!-- Navn på kontrollør hos oppdragsgiver -->
+    <Kontrollert_av>Personnavn</Kontrollert_av>
+    <!-- Dato for revisjon, formatt: åååå.mm.dd -->
+    <Revisjondato>2026.11.27</Revisjondato>
+    <!-- Dato godkjent, format: åååå.mm.dd -->
+    <Godkjent_dato>2026.11.28</Godkjent_dato>
+  </Revisjon>
+
+ <Fullføringsgrad>
+  <!-- Kan brukes til å angi dokumentasjonens fullføringsgrad, se R110 kapittel 4.1.7.11 -->
+    <!-- Tillatte verdier: Fullføringsgrad x vekting. Enhet: % -->
+    <Fullføringsgrad>50</Fullføringsgrad>
+    <!-- Tillatte verdier: 0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100. Enhet: % -->
+    <Ferdigstillelsesgrad>50</Ferdigstillelsesgrad>
+    <!-- Tillatte verdier: 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1 -->
+    <Vekting>1</Vekting>
+  </Fullføringsgrad>
 </Metadata>
 

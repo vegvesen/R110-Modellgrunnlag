@@ -138,45 +138,39 @@
     <Visualiseringssone> (261364.75,6649478.70 261703.25,6649975.87 261229.88,6650459.82 260497.34,6649904.47)</Visualiseringssone>
    </Prosjektomrade>
  
-  <!-- SOSI -->
-  <SOSI>
-    <!-- Tillatte verdier: Ikke_kontrollert, Kontrollert_godkjent, Kontrollert_ikke-godkjent -->
-    <!-- Er metadata utdatert? -->
-    <SOSI_9_metadataEtableringsDato>Kontrollert_godkjent</SOSI_9_metadataEtableringsDato>
-    <!-- Hvem har utarbeidet datasettet. -->
-    <SOSI_48_Kontaktpunkt>Kontrollert_godkjent</SOSI_48_Kontaktpunkt>
-    <!-- Har data riktig kvalitet? -->
-    <SOSI_57_datasettOpplosning>Kontrollert_godkjent</SOSI_57_datasettOpplosning>
-    <!-- Hvilket fagtema beskrives. -->
-    <SOSI_60_temakategori>Kontrollert_godkjent</SOSI_60_temakategori>
-    <!--  Datasettets dekningsgrad i prosjektområdet? -->
-    <SOSI_64_Utstrekning>Kontrollert_godkjent</SOSI_64_Utstrekning>
-    <!-- Er det restriksjoner på bruk av datasettet? -->
-    <SOSI_68_brukBegrensninger>Kontrollert_godkjent</SOSI_68_brukBegrensninger>
-    <!-- Er det restriksjoner på tilgang til datasettet? -->
-    <SOSI_70_tilgangRestriksjoner>Kontrollert_godkjent</SOSI_70_tilgangRestriksjoner>
-    <!--  Er det restriksjoner på brukere av datasettet? -->
-    <SOSI_71_brukerRestriksjoner>Kontrollert_godkjent</SOSI_71_brukerRestriksjoner>
-    <!-- Merknad: Er det arestriksjoner på bruk av datasettet? -->
-    <SOSI_72_andreRestriksjoner>Kontrollert_godkjent</SOSI_72_andreRestriksjoner>
-    <!-- Merknad: Er datasettet utdatert? -->
-    <SOSI_89_prosessDato_etablering>Kontrollert_godkjent</SOSI_89_prosessDato_etablering>
-    <!-- Merknad: Er datasettet utdatert? -->
-    <SOSI_300_publiseringsDato>Kontrollert_godkjent</SOSI_300_publiseringsDato>
-    <!-- Merknad: Datasettets dekningsgrad i prosjektområdet? -->
-    <SOSI_343_GeografiskAvgrensningBoks>Kontrollert_godkjent</SOSI_343_GeografiskAvgrensningBoks>
-    <!-- Merknad: Er data gyldige? -->
-    <SOSI_351_gyldighetTidsrom>Kontrollert_godkjent</SOSI_351_gyldighetTidsrom>
-  </SOSI>
+ 
+   <!-- Registrering, se R110 kapittel 3 -->
+  <Registrering>
+     <!-- Beskriv datafangstmetode -->
+    <Datafangstmetode>Laserskanning</Datafangstmetode>
+    <!-- Beskriv type beregning utført -->
+    <Utforte_beregninger>Koordinatberegning</Utforte_beregninger>
+    <!-- Beskriv type programvare benyttet inkludert versjon -->
+    <Programvare_benyttet>Eksempelprogram 1.0</Programvare_benyttet>
+    <!-- Eventuelle tilleggsopplysninger -->
+    <Kommentar_til_arbeidet>Det var en fin dag i skogen.</Kommentar_til_arbeidet>
+    <!-- Beskriv metode for tynning av data -->
+    <Metode_for_tynning_av_data>Punktutvalg</Metode_for_tynning_av_data>
+    <!-- Beskriv metode for høydejustering av laserdata/modell mot landmålte data. -->
+    <Metode_for_hoydejustering>Justering mot kontrollpunkter</Metode_for_hoydejustering>
+    <!-- Beskriv hvilke knekklinjer som er målt inn før/etter skanning  -->
+    <Malte_knekklinjer>Vegkant, kantstein</Malte_knekklinjer>
+    <!-- Beskriv hvilke kontrollobjekter som er målt inn før skanning -->
+    <Malte_kontrollobjekter>Kontrollpunkter</Malte_kontrollobjekter>
+    <!-- Oppgi tidspunkt for registrering -->
+    <Registreringstidspunkt>Kontrollpunkter</Registreringstidspunkt>
+  </Registrering>
 
+  
   <Kvalitet>
   <!-- Kan brukes til å angi kvalitet på registrerte data eller grunnlagsmodeller, se R110 kapittel 3 og 4.2.1.3 -->
     <!-- Tillatte verdier: ≤+/- 2, +/- 3-6, +/- 6-20, +/-20-200. Enhet: cm -->
-    <Stedfestingsnoyaktighet>≤+/- 2 cm</Stedfestingsnoyaktighet>
+    <Stedfestingsnoyaktighet-grunnriss>≤+/- 2 cm</Stedfestingsnoyaktighet-grunnriss>
+    <!-- Tillatte verdier: ≤+/- 2, +/- 3-6, +/- 6-20, +/-20-200, HøydeAntatt. Enhet: cm -->
+    <Stedfestingsnoyaktighet-høyde>≤+/- 2 cm</Stedfestingsnoyaktighet-høyde>
     <!-- Tillatte verdier: 0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100. Enhet: % -->
     <Dekningsgrad>100</Dekningsgrad>
   </Kvalitet>
-
 
 </Metadata>
 

@@ -141,7 +141,9 @@
   <Kvalitet>
   <!-- Kan brukes til å angi kvalitet på registrerte data eller grunnlagsmodeller, se R110 kapittel 3 og 4.2.1.3 -->
     <!-- Tillatte verdier: ≤+/- 2, +/- 3-6, +/- 6-20, +/-20-200. Enhet: cm -->
-    <Stedfestingsnoyaktighet>≤+/- 2 cm</Stedfestingsnoyaktighet>
+    <Stedfestingsnoyaktighet-grunnriss>≤+/- 2 cm</Stedfestingsnoyaktighet-grunnriss>
+    <!-- Tillatte verdier: ≤+/- 2, +/- 3-6, +/- 6-20, +/-20-200, HøydeAntatt. Enhet: cm -->
+    <Stedfestingsnoyaktighet-høyde>≤+/- 2 cm</Stedfestingsnoyaktighet-høyde>
     <!-- Tillatte verdier: 0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100. Enhet: % -->
     <Dekningsgrad>100</Dekningsgrad>
   </Kvalitet>

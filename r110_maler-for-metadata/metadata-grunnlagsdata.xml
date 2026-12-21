@@ -138,29 +138,6 @@
     <Visualiseringssone> (261364.75,6649478.70 261703.25,6649975.87 261229.88,6650459.82 260497.34,6649904.47)</Visualiseringssone>
    </Prosjektomrade>
  
- 
-   <!-- Registrering, se R110 kapittel 3 -->
-  <Registrering>
-     <!-- Beskriv datafangstmetode -->
-    <Datafangstmetode>Laserskanning</Datafangstmetode>
-    <!-- Beskriv type beregning utført -->
-    <Utforte_beregninger>Koordinatberegning</Utforte_beregninger>
-    <!-- Beskriv type programvare benyttet inkludert versjon -->
-    <Programvare_benyttet>Eksempelprogram 1.0</Programvare_benyttet>
-    <!-- Eventuelle tilleggsopplysninger -->
-    <Kommentar_til_arbeidet>Det var en fin dag i skogen.</Kommentar_til_arbeidet>
-    <!-- Beskriv metode for tynning av data -->
-    <Metode_for_tynning_av_data>Punktutvalg</Metode_for_tynning_av_data>
-    <!-- Beskriv metode for høydejustering av laserdata/modell mot landmålte data. -->
-    <Metode_for_hoydejustering>Justering mot kontrollpunkter</Metode_for_hoydejustering>
-    <!-- Beskriv hvilke knekklinjer som er målt inn før/etter skanning  -->
-    <Malte_knekklinjer>Vegkant, kantstein</Malte_knekklinjer>
-    <!-- Beskriv hvilke kontrollobjekter som er målt inn før skanning -->
-    <Malte_kontrollobjekter>Kontrollpunkter</Malte_kontrollobjekter>
-    <!-- Oppgi tidspunkt for registrering -->
-    <Registreringstidspunkt>Kontrollpunkter</Registreringstidspunkt>
-  </Registrering>
-
   <!-- SOSI -->
   <SOSI>
     <!-- Tillatte verdier: Ikke_kontrollert, Kontrollert_godkjent, Kontrollert_ikke-godkjent -->
@@ -195,35 +172,13 @@
   <Kvalitet>
   <!-- Kan brukes til å angi kvalitet på registrerte data eller grunnlagsmodeller, se R110 kapittel 3 og 4.2.1.3 -->
     <!-- Tillatte verdier: ≤+/- 2, +/- 3-6, +/- 6-20, +/-20-200. Enhet: cm -->
-    <Stedfestingsnoyaktighet>≤+/- 2 cm</Stedfestingsnoyaktighet>
+    <Stedfestingsnoyaktighet-grunnriss>≤+/- 2 cm</Stedfestingsnoyaktighet-grunnriss>
+    <!-- Tillatte verdier: ≤+/- 2, +/- 3-6, +/- 6-20, +/-20-200, HøydeAntatt. Enhet: cm -->
+    <Stedfestingsnoyaktighet-høyde>≤+/- 2 cm</Stedfestingsnoyaktighet-høyde>
     <!-- Tillatte verdier: 0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100. Enhet: % -->
     <Dekningsgrad>100</Dekningsgrad>
   </Kvalitet>
 
- <Revisjon>
-   <!--Sluttdokumentasjon og «som utført» skal ikke ha metadata om revisjon -->
-    <!-- Tillatte verdier: A-Z -->
-    <Revisjonsbokstav>A</Revisjonsbokstav>
-    <!-- Beskriv revisjonen -->
-    <Beskrivelse>Eksempel på revisjon</Beskrivelse>
-    <!-- Navn på utførende -->
-    <Utfort_av>Personnavn</Utfort_av>
-    <!-- Navn på kontrollør hos oppdragsgiver -->
-    <Kontrollert_av>Personnavn</Kontrollert_av>
-    <!-- Dato for revisjon, formatt: åååå.mm.dd -->
-    <Revisjondato>2026.11.27</Revisjondato>
-    <!-- Dato godkjent, format: åååå.mm.dd -->
-    <Godkjent_dato>2026.11.28</Godkjent_dato>
-  </Revisjon>
 
- <Fullføringsgrad>
-  <!-- Kan brukes til å angi dokumentasjonens fullføringsgrad, se R110 kapittel 4.1.7.11 -->
-    <!-- Tillatte verdier: Fullføringsgrad x vekting. Enhet: % -->
-    <Fullføringsgrad>50</Fullføringsgrad>
-    <!-- Tillatte verdier: 0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100. Enhet: % -->
-    <Ferdigstillelsesgrad>50</Ferdigstillelsesgrad>
-    <!-- Tillatte verdier: 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1 -->
-    <Vekting>1</Vekting>
-  </Fullføringsgrad>
 </Metadata>
 
