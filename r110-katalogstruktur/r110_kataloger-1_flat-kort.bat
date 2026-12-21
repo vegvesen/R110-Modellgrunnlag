@@ -1,0 +1,80 @@
+@echo off
+REM Batch-filen etablerer katalogstruktur iht. R110 Modellgrunnlag sine dokumentasjonstyper
+
+REM Define the root folder name
+SET RootFolder="mal1_r110_flat-kort"
+
+REM Create the main folders and their immediate subfolders
+mkdir %RootFolder%\g_norge-digitalt
+mkdir %RootFolder%\g_statens-vegvesen
+mkdir %RootFolder%\g_andre-dataeiere
+mkdir %RootFolder%\g_papirarkiver
+mkdir %RootFolder%\g_registrert-av-vegprosjekt
+mkdir %RootFolder%\r_landmaaling
+mkdir %RootFolder%\r_skanning
+mkdir %RootFolder%\r_geologisk-kartlegging
+mkdir %RootFolder%\r_maalinger
+mkdir %RootFolder%\r_inspeksjon
+mkdir %RootFolder%\r_befaring
+mkdir %RootFolder%\r_registrert-paa-anlegg
+mkdir %RootFolder%\m_g_arealplansituasjon
+mkdir %RootFolder%\m_g_befolkning
+mkdir %RootFolder%\m_g_bildedata
+mkdir %RootFolder%\m_g_bygg
+mkdir %RootFolder%\m_g_eiendom
+mkdir %RootFolder%\m_g_forurensning
+mkdir %RootFolder%\m_g_friluftsliv
+mkdir %RootFolder%\m_g_grunnforhold
+mkdir %RootFolder%\m_g_kulturarv
+mkdir %RootFolder%\m_g_landskap
+mkdir %RootFolder%\m_g_naturmangfold
+mkdir %RootFolder%\m_g_naturressurser
+mkdir %RootFolder%\m_g_naering
+mkdir %RootFolder%\m_g_samfunnssikkerhet
+mkdir %RootFolder%\m_g_samferdsel
+mkdir %RootFolder%\m_g_teknisk-infrastruktur
+mkdir %RootFolder%\m_g_terrengmodell
+mkdir %RootFolder%\m_g_vann
+mkdir %RootFolder%\m_g_vaer-og-klima
+mkdir %RootFolder%\m_f_arealplan
+mkdir %RootFolder%\m_f_belysning
+mkdir %RootFolder%\m_f_bru
+mkdir %RootFolder%\m_f_bygninger
+mkdir %RootFolder%\m_f_elektro
+mkdir %RootFolder%\m_f_ferjekai
+mkdir %RootFolder%\m_f_gatemoebler
+mkdir %RootFolder%\m_f_geologi
+mkdir %RootFolder%\m_f_geoteknikk
+mkdir %RootFolder%\m_f_grunnerverv
+mkdir %RootFolder%\m_f_konstruksjoner
+mkdir %RootFolder%\m_f_kulturminnevern
+mkdir %RootFolder%\m_f_massehandtering
+mkdir %RootFolder%\m_f_naturvern
+mkdir %RootFolder%\m_f_overvann
+mkdir %RootFolder%\m_f_rekkverk
+mkdir %RootFolder%\m_f_risikoreduksjon
+mkdir %RootFolder%\m_f_signal
+mkdir %RootFolder%\m_f_skilt
+mkdir %RootFolder%\m_f_steinsetting
+mkdir %RootFolder%\m_f_terrengforming
+mkdir %RootFolder%\m_f_tunnel
+mkdir %RootFolder%\m_f_vann-og-avloep
+mkdir %RootFolder%\m_f_veg
+mkdir %RootFolder%\m_f_vegetasjon
+mkdir %RootFolder%\m_f_vegoppmerking
+mkdir %RootFolder%\m_tverrfaglig
+mkdir %RootFolder%\m_situasjon
+mkdir %RootFolder%\m_samordning
+mkdir %RootFolder%\b_animasjonsfilm
+mkdir %RootFolder%\b_manipulerte-bilder
+mkdir %RootFolder%\b_foto-og-video
+mkdir %RootFolder%\prosjektpresentasjoner
+mkdir %RootFolder%\d_stikningsdata
+mkdir %RootFolder%\d_maskinstyringsdata
+mkdir %RootFolder%\d_nvdb-og-fkb
+mkdir %RootFolder%\t_fag
+mkdir %RootFolder%\t_modellsupplement
+mkdir %RootFolder%\t_forvaltning-drift-vedlikehold
+mkdir %RootFolder%\dokumenter
+echo Folder structure created in %RootFolder%!
+pause

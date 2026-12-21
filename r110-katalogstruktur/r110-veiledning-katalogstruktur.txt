@@ -1,0 +1,4 @@
+Veiledning
+Se håndbok R110 Modellgrunnlag kapittel 1.1.1 for oversikt over dokumentasjonstyper. 
+R110-lang bruker fulle navn på katalogene. 
+R110-kort bruker forkortelser i henhold til R110 Modellgrunnlag kapittel 1.9.2. 

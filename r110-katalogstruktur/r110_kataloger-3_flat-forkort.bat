@@ -1,0 +1,81 @@
+@echo off
+REM Batch-filen etablerer katalogstruktur iht. R110 Modellgrunnlag sine dokumentasjonstyper
+
+REM Define the root folder name
+SET RootFolder="mal3_r110_flat-forkort"
+
+REM Create the main folders and their immediate subfolders
+mkdir %RootFolder%\g_ndg
+mkdir %RootFolder%\g_svv
+mkdir %RootFolder%\g_ade
+mkdir %RootFolder%\g_pap
+mkdir %RootFolder%\g_reg
+mkdir %RootFolder%\r_lm
+mkdir %RootFolder%\r_sk
+mkdir %RootFolder%\r_ge
+mkdir %RootFolder%\r_ml
+mkdir %RootFolder%\r_in
+mkdir %RootFolder%\r_be
+mkdir %RootFolder%\r_ra
+mkdir %RootFolder%\m_g_aps
+mkdir %RootFolder%\m_g_bef
+mkdir %RootFolder%\m_g_bil
+mkdir %RootFolder%\m_g_byg
+mkdir %RootFolder%\m_g_eie
+mkdir %RootFolder%\m_g_for
+mkdir %RootFolder%\m_g_fri
+mkdir %RootFolder%\m_g_gru
+mkdir %RootFolder%\m_g_kul
+mkdir %RootFolder%\m_g_lan
+mkdir %RootFolder%\m_g_nam
+mkdir %RootFolder%\m_g_nar
+mkdir %RootFolder%\m_g_nae
+mkdir %RootFolder%\m_g_sas
+mkdir %RootFolder%\m_g_saf
+mkdir %RootFolder%\m_g_tei
+mkdir %RootFolder%\m_g_ter
+mkdir %RootFolder%\m_g_van
+mkdir %RootFolder%\m_g_var
+mkdir %RootFolder%\m_f_apl
+mkdir %RootFolder%\m_f_bel
+mkdir %RootFolder%\m_f_bru
+mkdir %RootFolder%\m_f_byg
+mkdir %RootFolder%\m_f_ele
+mkdir %RootFolder%\m_f_kai
+mkdir %RootFolder%\m_f_gmo
+mkdir %RootFolder%\m_f_gel
+mkdir %RootFolder%\m_f_get
+mkdir %RootFolder%\m_f_grv
+mkdir %RootFolder%\m_f_kon
+mkdir %RootFolder%\m_f_kul
+mkdir %RootFolder%\m_f_mas
+mkdir %RootFolder%\m_f_ytm
+mkdir %RootFolder%\m_f_ovv
+mkdir %RootFolder%\m_f_vre
+mkdir %RootFolder%\m_f_ros
+mkdir %RootFolder%\m_f_vsi
+mkdir %RootFolder%\m_f_vsk
+mkdir %RootFolder%\m_f_sts
+mkdir %RootFolder%\m_f_ter
+mkdir %RootFolder%\m_f_tun
+mkdir %RootFolder%\m_f_voa
+mkdir %RootFolder%\m_f_veg
+mkdir %RootFolder%\m_f_vts
+mkdir %RootFolder%\m_f_vop
+mkdir %RootFolder%\m_tv
+mkdir %RootFolder%\m_si
+mkdir %RootFolder%\m_sa
+mkdir %RootFolder%\m_pr
+mkdir %RootFolder%\b_af
+mkdir %RootFolder%\b_mb
+mkdir %RootFolder%\b_fv
+mkdir %RootFolder%\prs
+mkdir %RootFolder%\d_sd
+mkdir %RootFolder%\d_md
+mkdir %RootFolder%\d_nf
+mkdir %RootFolder%\t_fag
+mkdir %RootFolder%\t_sup
+mkdir %RootFolder%\t_fdv
+mkdir %RootFolder%\d
+echo Folder structure created in %RootFolder%!
+pause

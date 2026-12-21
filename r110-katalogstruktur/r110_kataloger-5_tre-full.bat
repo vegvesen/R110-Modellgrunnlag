@@ -1,0 +1,81 @@
+@echo off
+REM Batch-filen etablerer katalogstruktur iht. R110 Modellgrunnlag sine dokumentasjonstyper
+
+REM Define the root folder name
+SET RootFolder="mal5_r110_tre-full"
+
+REM Create the main folders and their immediate subfolders
+mkdir %RootFolder%\grunnlagsdata\norge-digitalt
+mkdir %RootFolder%\grunnlagsdata\statens-vegvesen
+mkdir %RootFolder%\grunnlagsdata\andre-dataeiere
+mkdir %RootFolder%\grunnlagsdata\papirarkiver
+mkdir %RootFolder%\grunnlagsdata\registrert-av-vegprosjekt
+mkdir %RootFolder%\registreringer\landmaaling
+mkdir %RootFolder%\registreringer\skanning
+mkdir %RootFolder%\registreringer\geologisk-kartlegging
+mkdir %RootFolder%\registreringer\maalinger
+mkdir %RootFolder%\registreringer\inspeksjon
+mkdir %RootFolder%\registreringer\befaring
+mkdir %RootFolder%\registreringer\registrert-paa-anlegg
+mkdir %RootFolder%\modeller\grunnlag\arealplansituasjon
+mkdir %RootFolder%\modeller\grunnlag\befolkning
+mkdir %RootFolder%\modeller\grunnlag\bildedata
+mkdir %RootFolder%\modeller\grunnlag\bygg
+mkdir %RootFolder%\modeller\grunnlag\eiendom
+mkdir %RootFolder%\modeller\grunnlag\forurensning
+mkdir %RootFolder%\modeller\grunnlag\friluftsliv
+mkdir %RootFolder%\modeller\grunnlag\grunnforhold
+mkdir %RootFolder%\modeller\grunnlag\kulturarv
+mkdir %RootFolder%\modeller\grunnlag\landskap
+mkdir %RootFolder%\modeller\grunnlag\naturmangfold
+mkdir %RootFolder%\modeller\grunnlag\naturressurser
+mkdir %RootFolder%\modeller\grunnlag\naering
+mkdir %RootFolder%\modeller\grunnlag\samfunnssikkerhet
+mkdir %RootFolder%\modeller\grunnlag\samferdsel
+mkdir %RootFolder%\modeller\grunnlag\teknisk-infrastruktur
+mkdir %RootFolder%\modeller\grunnlag\terrengmodell
+mkdir %RootFolder%\modeller\grunnlag\vann
+mkdir %RootFolder%\modeller\grunnlag\vaer-og-klima
+mkdir %RootFolder%\modeller\fag\arealplan
+mkdir %RootFolder%\modeller\fag\belysning
+mkdir %RootFolder%\modeller\fag\bru
+mkdir %RootFolder%\modeller\fag\bygninger
+mkdir %RootFolder%\modeller\fag\elektro
+mkdir %RootFolder%\modeller\fag\ferjekai
+mkdir %RootFolder%\modeller\fag\gatemoebler
+mkdir %RootFolder%\modeller\fag\geologi
+mkdir %RootFolder%\modeller\fag\geoteknikk
+mkdir %RootFolder%\modeller\fag\grunnerverv
+mkdir %RootFolder%\modeller\fag\konstruksjoner
+mkdir %RootFolder%\modeller\fag\kulturminnevern
+mkdir %RootFolder%\modeller\fag\massehandtering
+mkdir %RootFolder%\modeller\fag\naturvern
+mkdir %RootFolder%\modeller\fag\overvann
+mkdir %RootFolder%\modeller\fag\rekkverk
+mkdir %RootFolder%\modeller\fag\risikoreduksjon
+mkdir %RootFolder%\modeller\fag\signal
+mkdir %RootFolder%\modeller\fag\skilt
+mkdir %RootFolder%\modeller\fag\steinsetting
+mkdir %RootFolder%\modeller\fag\terrengforming
+mkdir %RootFolder%\modeller\fag\tunnel
+mkdir %RootFolder%\modeller\fag\vann-og-avloep
+mkdir %RootFolder%\modeller\fag\veg
+mkdir %RootFolder%\modeller\fag\vegetasjon
+mkdir %RootFolder%\modeller\fag\vegoppmerking
+mkdir %RootFolder%\modeller\presentasjon
+mkdir %RootFolder%\modeller\tverrfaglig
+mkdir %RootFolder%\modeller\situasjon
+mkdir %RootFolder%\modeller\samordning
+mkdir %RootFolder%\bilder-film\animasjonsfilm
+mkdir %RootFolder%\bilder-film\manipulerte-bilder
+mkdir %RootFolder%\bilder-film\foto-og-video
+mkdir %RootFolder%\prosjektpresentasjoner
+mkdir %RootFolder%\datasett\stikningsdata
+mkdir %RootFolder%\datasett\maskinstyringsdata
+mkdir %RootFolder%\datasett\nvdb-og-fkb
+mkdir %RootFolder%\tegninger\fag
+mkdir %RootFolder%\tegninger\modellsupplement
+mkdir %RootFolder%\tegninger\forvaltning-drift-vedlikehold
+mkdir %RootFolder%\dokumenter
+echo Folder structure created in %RootFolder%!
+pause

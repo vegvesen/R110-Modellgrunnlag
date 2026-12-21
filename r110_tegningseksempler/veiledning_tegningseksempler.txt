@@ -1,0 +1,8 @@
+**Tegningseksempler**
+
+Eksemplene er veiledende, krav til innhold og utforming avtales i prosjektet. 
+
+\- c-tegning: Formål: Arealplantegninger. Se beskrivelse i R110 kapittel 5.2.1 og 4.3.2. Eksempelet er hentet fra R700 Tegningsgrunnlag.
+
+\- w-tegning: Formål: Grunnervervstegninger. Se beskrivelse i R110 kapittel 5.2.2 og 4.3.11. Eksempelet er hentet fra R700 Tegningsgrunnlag.
+

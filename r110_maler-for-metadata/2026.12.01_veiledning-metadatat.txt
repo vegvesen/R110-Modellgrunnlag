@@ -1,0 +1,43 @@
+Maler for metadata på xml-format kan editeres med Notepad++ eller tilvarende teksbehandlerprogramvare. 
+I denne veiledning står det dato_ foran filnavn, på github står gjeldende dato for filen.
+Se oversikt over metadata på regnearkformat: dato_metadata-oversikt.ods
+
+Det er utarbeidet maler for metadata på xml-format for følgende tema:
+o Alle metadata: Filnavn: dato_metadata-alle.xml
+  Lagring og arkivering: Sted og status for lagrede/arkiverte data.
+  Prosjektinformasjon: Navn og nummer på prosjektet
+  Oppdragsgiver: Informasjon om oppdragsgiver
+  Utførende: Informasjon om utførende
+  Leveranse: Av hvem og når dokumentasjon er levert
+  Kvalitetskontroll: Informasjon om kvalitetskontroll
+  Tilgang: Informasjon om tilgangsbegrensninger
+  Koordinatsystem: Prosjektets koordinatsystem
+  Prosjektområde: Grenser for inngreps- og visualiseringssone.
+  Metadata for stedfestet informasjon.
+  Kontroll av grunnlagsdata.
+  Kvalitet: Kvalitet på registrerte data, grunnlagsdata eller grunnlagsmodeller.
+  Revisjon: Metadata om revisjoner.
+
+o Metadata for stedfestet informasjon Filnavn: dato_metadata-stedfestet-info.xml
+  Generelle metadata.
+  Koordinatsystem: Prosjektets koordinatsystem
+  Prosjektområde: Grenser for inngreps- og visualiseringssone.
+
+o Metadata for grunnlagsdata: Filnavn: dato_metadata-grunnlagsdata.xml
+  Generelle metadata.
+  Metadata for stedfestet informasjon.
+  Kontroll av grunnlagsdata.
+
+o Metadata for Registrering:  Filnavn: dato_metadata-registrering.xml
+  Generelle metadata.
+  Metadata for stedfestet informasjon
+  Kvalitet: Kvalitet på registrerte data, grunnlagsdata eller grunnlagsmodeller. 
+
+o Metadata for tegninger: Filnavn: dato_metadata-tegninger.xml
+  Generelle metadata
+  Revisjon: Metadata om revisjoner.
+
+o Metadata for dokumenter: Filnavn: dato_metadata-dokumenter.xml
+  Generelle metadata
+
+

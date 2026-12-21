@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Metadata iht. R110 kapittel 1.14.5 -->
+<Metadata>
+
+  <!-- Lagring og arkivering, se R110 kaittel 1.8 - 1.16 -->
+  <Lagring_arkivering_oppdragsgiver>
+    <!-- Angi lagringskatalog for prosjektfase eller dokumentasjonstype -->
+    <Sti-lagringskatalog>c:\temp\prosjekfasenummer\modeller</Sti-lagringskatalog>
+    <!-- Angi status på dokumentasjon lagringskatalog. Tillatte verdier: Milepælleveranse, Sluttdokumentasjon, Som utført -->
+    <Status-lagringskatalog>Revisjon C</Status-lagringskatalog>
+    <!-- Angi arkivkatalog for prosjekt/dokumentasjonstype -->
+    <Sti-arkivkatalog>c:\temp\arkiv\prosjektnummer</Sti-arkivkatalog>
+    <!-- Angi status på dokumentasjon i katalogen. Tillatte verdier: Milepælleveranse, Sluttdokumentasjon, Som utfoert -->
+    <Status-arkivkatalog>Som utfoert</Status-arkivkatalog>
+  </Lagring_arkivering_oppdragsgiver>
+
+  <Lagring_arkivering_utførende>
+    <!-- Angi lagringskatalog for prosjektfase eller dokumentasjonstype -->
+    <Sti-lagringskatalog>c:\temp\prosjekfasenummer\modeller</Sti-lagringskatalog>
+    <!-- Angi status på dokumentasjon lagringskatalog. Tillatte verdier: Milepælleveranse,  Sluttdokumentasjon, Som utført -->
+    <Status-lagringskatalog>Revisjon C</Status-lagringskatalog>
+    <!-- Angi arkivkatalog for prosjekt/dokumentasjonstype -->
+    <Sti-arkivkatalog>c:\temp\arkiv\prosjektnummer</Sti-arkivkatalog>
+    <!-- Angi status på dokumentasjon i katalogen. Tillatte verdier: Milepælleveranse, Sluttdokumentasjon, Som utfoert -->
+    <Status-arkivkatalog>Som utfoert</Status-arkivkatalog>
+  </Lagring_arkivering_utførende>
+
+  
+  <!-- Prosjektinformasjon, se R110 kapittel 1.11  -->
+  <Prosjektinformasjon>
+    <!-- Skriv hovedprosjektnavn -->
+    <Hovedprosjektnavn>Ev39_Kristiansand-Lyngdal</Hovedprosjektnavn>
+    <!-- Skriv hovedprosjektnummer -->
+    <Hovedprosjektnummer>123456</Hovedprosjektnummer>
+    <!-- Skriv navn på delprosjekt, kopier hvis det er flere delprosjekter -->
+    <Delprosjektnavn>Ev39_Lyngdal-Mandal</Delprosjektnavn>
+    <!-- Skriv navn på delprosjektnummer, kopier hvis det er flere delprosjekter -->
+   <Delprosjektnummer>123457</Delprosjektnummer>
+    <!-- Skriv fra - til profil -->
+    <Fra_til_profil>0–1000</Fra_til_profil>
+    <!-- skriv vegnummer -->
+    <Vegnummer>Ev39</Vegnummer>
+    <!-- Skriv prosjektfasenummer, kopier hvis det er flere prosjektfaser -->
+    <Prosjektfasenummer>123457gk</Prosjektfasenummer>
+    <!-- Skriv prosjektfasenavn -->
+    <Prosjektfasenavn>Konkurransegrunnlag for entreprise</Prosjektfasenavn>
+    <!-- Skriv prosjekteier -->
+    <Prosjekteier>Statens vegvesen</Prosjekteier>
+  </Prosjektinformasjon>
+
+
+  <!-- Oppdragsgiver -->
+  <Oppdragsgiver>
+   <Prosjekteier>Statens vegvesen</Prosjekteier>
+    <!-- Skriv organisasjonsnummer -->
+    <Organisasjonsnummer>000000000</Organisasjonsnummer>
+    <!-- Skriv organisatorisk enhet -->
+   <Organisatorisk_enhet>Utbyggingsstaben</Organisatorisk_enhet>
+    <!-- Skriv organisatorisk underenhet -->
+   <Organisatorisk_underenhet>Digitaliseringsstaben</Organisatorisk_underenhet>
+    <!-- Skriv kontakperson -->
+    <Kontaktperson>Personnavn</Kontaktperson>
+  </Oppdragsgiver>
+
+
+  <!-- Utførende -->
+  <Utfoerende>
+    <!-- Firmanavn -->
+    <Firmanavn>Eksempelkonsult AS</Firmanavn>
+    <!-- Organisasjonsnummer -->
+    <Organisasjonsnummer>000000000</Organisasjonsnummer>
+    <!-- Kontaktperson -->
+    <Kontaktperson>Personnavn</Kontaktperson>
+    <!-- Utarbeidet av -->
+    <Utarbeidet_av>Personnavn</Utarbeidet_av>
+  </Utfoerende>
+
+  <!-- Leveranse -->
+  <Leveranse>
+    <!-- Levert av: Firmanavn -->
+    <Levert-av_Firmanavn>Eksempelkonsult AS</Levert-av_Firmanavn>
+    <!-- Leveringsdato: åååå.mm.dd -->
+    <Leveringsdato>2027.12.01</Leveringsdato>
+    <!-- Kontaktperson -->
+    <Kontaktperson>Personnavn</Kontaktperson>
+    <!-- Utarbeidet av -->
+    <Utarbeidet_av>Personnavn</Utarbeidet_av>
+  </Leveranse>
+
+  
+  <!-- Kvalitetskontroll -->
+  <Kvalitetskontroll>
+    <!-- Firmanavn oppdragsgiver/utførende -->
+    <Kontrollor>Eksempel AS</Kontrollor>
+    <!-- Personnavn kontrollert av -->
+    <Utfort_av>Personnavn</Utfort_av>
+    <!-- Hva kontrollen gjelder: Milepaelleveranse, Sluttdokumentasjon, Som utført, Stikkprøve, Avviksmelding, Endringsmelding -->
+    <Gjelder>Milepaelleveranse</Gjelder>
+    <!-- Type kontroll: Egenkontroll, Kollegakontroll, Tverrfaglig kontroll, Oppdragsgiverkontroll -->
+    <Kontrolltype>Kollegakontroll</Kontrolltype>
+     <!-- Kontrollstatus: Avvist, Endring, Godkjent -->
+    <Kontrollstatus>Godkjent</Kontrollstatus>
+    <!-- Dato åååå.mm.dd -->
+    <Utfort_dato>2026.11.27</Utfort_dato>
+  </Kvalitetskontroll>
+
+
+  <!-- Tilgang, se R110 kapittel 1.8 - 1.10 -->
+  <Tilgang>
+    <!-- Tillatte verdier: Offentlig, Unntatt offentligheten, Skjermet/gradert -->
+    <Tilgangsniva>Offentlig</Tilgangsniva>
+    <!-- Tillatte verdier: Offentlig, Begrenset, Konfindensielt, Hemmelig, Strengt hemmelig -->
+    <Graderingsniva>Offentlig</Graderingsniva>
+    <!-- Tillatte verdier: Tilgangsrestriksjon, Hjemmel, Rolletilgang, Avskjermet tittel, Oppbevaringstid, Sletting -->
+    <Tilgangskontroll>Rolletilgang</Tilgangskontroll>
+    <!-- Tillatte verdier: Allmenn tilgang (grønn), Betinget tilgang (gul), Ikke-allmenn tilgang (rød). Merknad: Digidir sitt «Trafikklys-system» -->
+    <Alternativt>Betinget tilgang (gul)</Alternativt>
+  </Tilgang>
+
+
+ <Revisjon>
+   <!--Sluttdokumentasjon og «som utført» skal ikke ha metadata om revisjon -->
+    <!-- Tillatte verdier: A-Z -->
+    <Revisjonsbokstav>A</Revisjonsbokstav>
+    <!-- Beskriv revisjonen -->
+    <Beskrivelse>Eksempel på revisjon</Beskrivelse>
+    <!-- Navn på utførende -->
+    <Utfort_av>Personnavn</Utfort_av>
+    <!-- Navn på kontrollør hos oppdragsgiver -->
+    <Kontrollert_av>Personnavn</Kontrollert_av>
+    <!-- Dato for revisjon, formatt: åååå.mm.dd -->
+    <Revisjondato>2026.11.27</Revisjondato>
+    <!-- Dato godkjent, format: åååå.mm.dd -->
+    <Godkjent_dato>2026.11.28</Godkjent_dato>
+  </Revisjon>
+
+</Metadata>
+
