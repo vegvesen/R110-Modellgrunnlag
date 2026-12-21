@@ -9,7 +9,7 @@ AC1032
   9
 $ACADMAINTVER
  90
-      328
+      427
   9
 $DWGCODEPAGE
   3
@@ -193,7 +193,7 @@ $DISPSILH
   9
 $DIMSCALE
  40
-1.0
+1000.0
   9
 $DIMASZ
  40
@@ -573,19 +573,19 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2460794.858564815
+2461396.695405093
   9
 $TDUUPDATE
  40
-2460794.775231482
+2461396.653738426
   9
 $TDINDWG
  40
-0.0152083333
+0.0220833333
   9
 $TDUSRTIMER
  40
-0.0152083333
+0.0220833333
   9
 $USRTIMER
  70
@@ -625,7 +625,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-1383
+1553
   9
 $SURFTAB1
  70
@@ -1009,7 +1009,7 @@ $FINGERPRINTGUID
   9
 $VERSIONGUID
   2
-{D5DFA475-D5DA-DE48-92C1-9A512E7F9EA5}
+{E1CC87C5-6CED-DC43-ACC5-C90F1A67CCD1}
   9
 $EXTNAMES
 290
@@ -1287,7 +1287,7 @@ ObjectDBX Classes
  90
      1153
  91
-       20
+      222
 280
      0
 281
@@ -1351,7 +1351,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        1
 280
      0
 281
@@ -1591,7 +1591,7 @@ AeccvBase130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Addres
  90
       129
  91
-      226
+      230
 280
      0
 281
@@ -1607,7 +1607,7 @@ AeccvBase130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Addres
  90
       129
  91
-      226
+      230
 280
      0
 281
@@ -1623,7 +1623,7 @@ AeccvBase130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Addres
  90
       129
  91
-     1249
+     1293
 280
      0
 281
@@ -1799,7 +1799,7 @@ AecBase80|Product Desc: Autodesk Architectural Desktop 2007 |Company: Autodesk,I
  90
       129
  91
-        0
+        1
 280
      0
 281
@@ -10109,6 +10109,758 @@ AcGeoLocationUI
 281
      0
   0
+CLASS
+  1
+AECC_DISP_REP_PROFILE_CROSSING
+  2
+AeccDbDispRepProfileCrossing
+  3
+AeccLand130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_CANT_BAND_LABEL_GROUP
+  2
+AeccDbViewCantBandLabeling
+  3
+AeccLand130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_COGO_BAND_LABEL_GROUP
+  2
+AeccDbViewCogoBandLabeling
+  3
+AeccLand130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_DISTANCE_BAND_LABEL_GROUP
+  2
+AeccDbViewDistanceBandLabeling
+  3
+AeccLand130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_PROFILE_CROSSING_LABEL
+  2
+AeccDbViewProfileCrossingLabeling
+  3
+AeccLand130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+        0
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_PRESSURENETWORK_BAND_LABEL_GROUP
+  2
+AeccDbViewPressureNetworkBandLabeling
+  3
+AeccLand130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+        0
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_ALIGNMENT_CANT_INFO_LABEL
+  2
+AeccDbViewAlignmentCantInfoLabel
+  3
+AeccLand130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+        0
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_SPEED_BAND_LABEL_GROUP
+  2
+AeccDbViewSpeedBandLabeling
+  3
+AeccLand130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_SPANNING_PRESSURE_PIPE_PROFILE_LABELING
+  2
+AeccDbViewSpanningPressurePipeProfileLabel
+  3
+AeccPressurePipes130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+        0
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_FITTING_SECTION_LABELING
+  2
+AeccDbViewFittingSectionLabel
+  3
+AeccPressurePipes130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+        0
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_SPANNING_PRESSURE_PIPE_LABELING
+  2
+AeccDbViewSpanningPressurePipeLabel
+  3
+AeccPressurePipes130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+        0
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_APPURTENANCE_SECTION_LABELING
+  2
+AeccDbViewAppurtenanceSectionLabel
+  3
+AeccPressurePipes130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+        0
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_FEATURE_FROFILE
+  2
+AeccDbProfileViewBridgeFeature
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_GIRDER_FROFILE
+  2
+AeccDbProfileViewBridgeGirder
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_ABUTMENT_FROFILE
+  2
+AeccDbProfileViewBridgeAbutment
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_GENERICOBJ_FROFILE
+  2
+AeccDbProfileViewBridgeGenericObj
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_DECK_FROFILE
+  2
+AeccDbProfileViewBridgeDeck
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_FOUNDATION_FROFILE
+  2
+AeccDbProfileViewBridgeFoundation
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_PIER_FROFILE
+  2
+AeccDbProfileViewBridgePier
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_FEATURE
+  2
+AeccDbViewBridgeFeature
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_GENERICOBJ
+  2
+AeccDbViewBridgeGenericObj
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_FOUNDATION
+  2
+AeccDbViewBridgeFoundation
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_ABUTMENT_LABELING
+  2
+AeccDbViewBridgeAbutmentLabeling
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_GRIDER_LABELING
+  2
+AeccDbViewBridgeGirderLabeling
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_GIRDER_GROUP_LABELING
+  2
+AeccDbViewBridgeGirderGroupLabeling
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_TURNOUT_CRITICALPOINTS_LABELING
+  2
+AeccDbViewTurnoutCriticalPointsLabel
+  3
+AeccRail130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+        0
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_TURNOUT_CRITICALPOINTS_LABEL_PROFILE
+  2
+AeccDbViewTurnoutCriticalPointsLabelProfile
+  3
+AeccRail130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+        0
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_TURNOUT_DIMENSION_LABEL_PLAN
+  2
+AeccDbViewTurnoutDimensionLabelPlan
+  3
+AeccRail130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+        0
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_PIER_LABELING
+  2
+AeccDbViewBridgePierLabeling
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_ABUTMENT
+  2
+AeccDbViewBridgeAbutment
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_GENERICOBJ_LABELING
+  2
+AeccDbViewBridgeGenericObjLabeling
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_GIRDER
+  2
+AeccDbViewBridgeGirder
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_PIER
+  2
+AeccDbViewBridgePier
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_FOUNDATION_LABELING
+  2
+AeccDbViewBridgeFoundationLabeling
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_GRAPHPROFILE_TURNOUT
+  2
+AeccDbDispRepGraphProfileTurnout
+  3
+AeccRail130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_TURNOUT
+  2
+AeccDbDispRepTurnout
+  3
+AeccRail130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_DECK_LABELING
+  2
+AeccDbViewBridgeDeckLabeling
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_BRIDGE_DECK
+  2
+AeccDbViewBridgeDeck
+  3
+AeccBridge130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_TURNOUT_DIMENSION_LABEL_PROFILE
+  2
+AeccDbViewTurnoutDimensionLabelProfile
+  3
+AeccRail130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+        0
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_TURNOUT_LABELING
+  2
+AeccDbViewTurnoutLabel
+  3
+AeccRail130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+        0
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_TURNOUT_LABELING_PROFILE
+  2
+AeccDbViewTurnoutLabelProfile
+  3
+AeccRail130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+        0
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_POND_STYLE
+  2
+AeccDbPondStyle
+  3
+AeccStormWaterControl130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        2
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_UNDERGROUNDSTORAGE_STYLE
+  2
+AeccDbUndergroundStorageStyle
+  3
+AeccStormWaterControl130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        2
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_CHANNEL_STYLE
+  2
+AeccDbChannelStyle
+  3
+AeccDrainageChannel130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+     1024
+ 91
+        2
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_POND
+  2
+AeccDbDispRepUndergroundStorage
+  3
+AeccStormWaterControl130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+        0
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_POND
+  2
+AeccDbDispRepPond
+  3
+AeccStormWaterControl130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+        0
+ 91
+        1
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+AECC_DISP_REP_CHANNEL
+  2
+AeccDbDispRepChannel
+  3
+AeccDrainageChannel130|Product Desc: Autodesk Civil 3D |Company: Autodesk,Inc. |WEB Address: www.autodesk.com
+ 90
+        0
+ 91
+        1
+280
+     0
+281
+     0
+  0
 ENDSEC
   0
 SECTION
@@ -10177,9 +10929,9 @@ AcDbViewportTableRecord
  37
 0.0
  40
-23814.83218463884
+34612.39450756751
  41
-2.944594594594594
+2.015247776365946
  42
 50.0
  43
@@ -18911,7 +19663,7 @@ AcDbEllipse
 220
 0.0
 230
--1.0
+-0.9999999999999998
  40
 0.7071068232896051
  41
@@ -20379,7 +21131,7 @@ AcDbEllipse
 220
 0.0
 230
-0.9999999999999998
+1.0
  40
 0.7071068232896052
  41
@@ -20843,7 +21595,7 @@ EF
   3
 ACDB_RECOMPOSE_DATA
 350
-1382
+1552
   3
 AcDbVariableDictionary
 350
@@ -20883,7 +21635,7 @@ E60
   3
 AECC_LASTSAVED_APPVERSION
 350
-1376
+1546
   3
 ASE_INDEX_DICTIONARY
 350
@@ -21059,7 +21811,7 @@ AcDbXrecord
 300
 CIV3D
 300
-2025
+2027
 300
 
   0
@@ -21135,13 +21887,13 @@ AcDbXrecord
 280
      1
 300
-{D5DFA475-D5DA-DE48-92C1-9A512E7F9EA5}
+{72AD4CB5-3C8E-F643-891E-78ECC0E16245}
 301
 {3A6C669E-DCFE-4D4E-8BD6-C7AB5287C939}
 302
-{D5DFA475-D5DA-DE48-92C1-9A512E7F9EA5}
+{72AD4CB5-3C8E-F643-891E-78ECC0E16245}
 303
-C:\DATA\dak-koordinator\malprosjekter\lagnavngenerator\malfiler_dxf\gm-terreng.dxf
+C:\DATA\dak-koordinator\malprosjekter\lagnavngenerator\malfiler_dwg\gm-terreng.dwg
 301
 {F28EFAC9-3EFC-2742-AD57-52EED1D6129F}
 302
@@ -21541,85 +22293,61 @@ AcDbDictionary
 281
      1
   3
-*A1
+A0
 350
 1205
   3
-*A2
-350
-1206
-  3
-*A3
-350
-1207
-  3
-*A4
-350
-1208
-  3
-*A5
-350
-1209
-  3
-*A6
-350
-120A
-  3
-*A7
-350
-120B
-  3
-*A8
-350
-120C
-  3
-*A9
-350
-120D
-  3
-A0
-350
-10D
-  3
 A1
 350
-3EB
+153A
   3
 A2
 350
-11B8
+153B
   3
 A3
 350
-11B9
+153C
   3
 A4
 350
-11BA
+153D
   3
 A5
 350
-11BB
+153E
   3
 A6
 350
-11BC
+153F
   3
 A7
 350
-11BD
+1540
   3
 A8
 350
-11BE
+1541
   3
 A9
 350
-11BF
+1542
   3
 B0
 350
-11C0
+1536
+  3
+B1
+350
+1543
+  3
+B2
+350
+1544
+  3
+B3
+350
+1545
   0
 DICTIONARY
   5
@@ -21783,7 +22511,7 @@ X-Ray
   0
 XRECORD
   5
-1382
+1552
 102
 {ACAD_REACTORS
 330
@@ -21877,7 +22605,7 @@ AcDbDictionary
   3
 _CurrQry
 350
-1377
+1547
   0
 DICTIONARY
   5
@@ -22015,6 +22743,10 @@ AeccDbDispRepCatchmentArea
 350
 5CB
   3
+AeccDbDispRepChannel
+350
+1476
+  3
 AeccDbDispRepCSVStationSlider
 350
 4C1
@@ -22071,6 +22803,10 @@ AeccDbDispRepGraphProfilePressurePart
 350
 5D3
   3
+AeccDbDispRepGraphProfileTurnout
+350
+13A9
+  3
 AeccDbDispRepHydroRegion
 350
 5CC
@@ -22115,6 +22851,10 @@ AeccDbDispRepPipeCSV
 350
 4B1
   3
+AeccDbDispRepPond
+350
+1475
+  3
 AeccDbDispRepPressurePipe
 350
 5D4
@@ -22126,6 +22866,10 @@ AeccDbDispRepPressurePipeCSV
 AeccDbDispRepPressurePipeNetwork
 350
 5D6
+  3
+AeccDbDispRepProfileCrossing
+350
+1387
   3
 AeccDbDispRepProfileProjection
 350
@@ -22203,6 +22947,14 @@ AeccDbDispRepSurfaceTinCSV
 350
 443
   3
+AeccDbDispRepTurnout
+350
+13AA
+  3
+AeccDbDispRepUndergroundStorage
+350
+1474
+  3
 AeccDbDispRepVAlignment
 350
 446
@@ -22215,9 +22967,41 @@ AeccDbDispRepViewFrame
 350
 4D0
   3
+AeccDbProfileViewBridgeAbutment
+350
+1395
+  3
+AeccDbProfileViewBridgeDeck
+350
+1397
+  3
+AeccDbProfileViewBridgeFeature
+350
+1393
+  3
+AeccDbProfileViewBridgeFoundation
+350
+1398
+  3
+AeccDbProfileViewBridgeGenericObj
+350
+1396
+  3
+AeccDbProfileViewBridgeGirder
+350
+1394
+  3
+AeccDbProfileViewBridgePier
+350
+1399
+  3
 AeccDbViewAlignment
 350
 448
+  3
+AeccDbViewAlignmentCantInfoLabel
+350
+138D
   3
 AeccDbViewAlignmentCantLabeling
 350
@@ -22287,13 +23071,81 @@ AeccDbViewAppurtenanceProfileLabel
 350
 5D9
   3
+AeccDbViewAppurtenanceSectionLabel
+350
+1392
+  3
 AeccDbViewAssembly
 350
 4C4
   3
+AeccDbViewBridgeAbutment
+350
+13A4
+  3
+AeccDbViewBridgeAbutmentLabeling
+350
+139D
+  3
+AeccDbViewBridgeDeck
+350
+13AC
+  3
+AeccDbViewBridgeDeckLabeling
+350
+13AB
+  3
+AeccDbViewBridgeFeature
+350
+139A
+  3
+AeccDbViewBridgeFoundation
+350
+139C
+  3
+AeccDbViewBridgeFoundationLabeling
+350
+13A8
+  3
+AeccDbViewBridgeGenericObj
+350
+139B
+  3
+AeccDbViewBridgeGenericObjLabeling
+350
+13A5
+  3
+AeccDbViewBridgeGirder
+350
+13A6
+  3
+AeccDbViewBridgeGirderGroupLabeling
+350
+139F
+  3
+AeccDbViewBridgeGirderLabeling
+350
+139E
+  3
+AeccDbViewBridgePier
+350
+13A7
+  3
+AeccDbViewBridgePierLabeling
+350
+13A3
+  3
+AeccDbViewCantBandLabeling
+350
+1388
+  3
 AeccDbViewCatchmentAreaLabel
 350
 5CD
+  3
+AeccDbViewCogoBandLabeling
+350
+1389
   3
 AeccDbViewContour
 350
@@ -22310,6 +23162,10 @@ E16
 AeccDbViewCrossingPressurePipeProfileLabel
 350
 E17
+  3
+AeccDbViewDistanceBandLabeling
+350
+138A
   3
 AeccDbViewFace
 350
@@ -22334,6 +23190,10 @@ AeccDbViewFittingLabel
 AeccDbViewFittingProfileLabel
 350
 5DB
+  3
+AeccDbViewFittingSectionLabel
+350
+1390
   3
 AeccDbViewFlowSegmentLabel
 350
@@ -22435,6 +23295,10 @@ AeccDbViewPointScheduleTable
 350
 46C
   3
+AeccDbViewPressureNetworkBandLabeling
+350
+138C
+  3
 AeccDbViewPressurePartTable
 350
 5DC
@@ -22450,6 +23314,10 @@ AeccDbViewPressurePipeProfileLabel
 AeccDbViewPressurePipeSectionLabel
 350
 E18
+  3
+AeccDbViewProfileCrossingLabeling
+350
+138B
   3
 AeccDbViewProfileDataBandLabeling
 350
@@ -22527,6 +23395,18 @@ AeccDbViewSpanningPipeProfileLabel
 350
 4BA
   3
+AeccDbViewSpanningPressurePipeLabel
+350
+1391
+  3
+AeccDbViewSpanningPressurePipeProfileLabel
+350
+138F
+  3
+AeccDbViewSpeedBandLabeling
+350
+138E
+  3
 AeccDbViewStaElevLabel
 350
 47B
@@ -22598,6 +23478,30 @@ AeccDbViewSvNetwork
 AeccDbViewTangentIntersectionTable
 350
 481
+  3
+AeccDbViewTurnoutCriticalPointsLabel
+350
+13A0
+  3
+AeccDbViewTurnoutCriticalPointsLabelProfile
+350
+13A1
+  3
+AeccDbViewTurnoutDimensionLabelPlan
+350
+13A2
+  3
+AeccDbViewTurnoutDimensionLabelProfile
+350
+13AD
+  3
+AeccDbViewTurnoutLabel
+350
+13AE
+  3
+AeccDbViewTurnoutLabelProfile
+350
+13AF
   3
 AeccDbViewVAlignmentCrestCurveLabeling
 350
@@ -23393,563 +24297,563 @@ AcDbDictionary
   3
 *A10
 350
-533
+4E8
   3
 *A100
 350
-563
+516
   3
 *A101
 350
-565
+518
   3
 *A102
 350
-52A
+3FF
   3
 *A103
 350
-58A
+539
   3
 *A104
 350
-545
+4F9
   3
 *A105
 350
-503
+416
   3
 *A106
 350
-4E2
+5A4
   3
 *A107
 350
-4E8
+5AA
   3
 *A108
 350
-51E
+4D6
   3
 *A109
 350
-428
+596
   3
 *A11
 350
-56C
+51E
   3
 *A110
 350
-58C
+53B
   3
 *A111
 350
-5A0
+54D
   3
 *A112
 350
-4E4
+5A6
   3
 *A113
 350
-4D8
+59A
   3
 *A114
 350
-58E
+53D
   3
 *A115
 350
-590
+53F
   3
 *A116
 350
-547
+4FB
   3
 *A117
 350
-418
+588
   3
 *A118
 350
-54B
+4FF
   3
 *A119
 350
-40E
+580
   3
 *A12
 350
-51A
+428
   3
 *A120
 350
-5A2
+54F
   3
 *A121
 350
-592
+541
   3
 *A122
 350
-594
+543
   3
 *A123
 350
-522
+4DA
   3
 *A124
 350
-5AE
+55B
   3
 *A125
 350
-535
+4EA
   3
 *A126
 350
-505
+5C2
   3
 *A127
 350
-403
+576
   3
 *A128
 350
-584
+408
   3
 *A129
 350
-5B0
+40C
   3
 *A13
 350
-5C0
+56C
   3
 *A130
 350
-507
+5C8
   3
 *A131
 350
-57C
+52C
   3
 *A132
 350
-5B2
+55D
   3
 *A133
 350
-5B4
+55F
   3
 *A134
 350
-4ED
+414
   3
 *A135
 350
-56A
+51C
   3
 *A136
 350
-4E6
+5A8
   3
 *A137
 350
-574
+524
   3
 *A138
 350
-5B6
+561
   3
 *A139
 350
-549
+4FD
   3
 *A14
 350
-41E
+58C
   3
 *A140
 350
-559
+50B
   3
 *A141
 350
-405
+578
   3
 *A15
 350
-4DE
+5A0
   3
 *A16
 350
-52E
+4E4
   3
 *A17
 350
-520
+4D8
   3
 *A18
 350
-420
+58E
   3
 *A19
 350
-422
+590
   3
 *A2
 350
-582
+533
   3
 *A20
 350
-598
+547
   3
 *A21
 350
-509
+418
   3
 *A22
 350
-59E
+54B
   3
 *A23
 350
-3FD
+40E
   3
 *A24
 350
-568
+51A
   3
 *A25
 350
-4E0
+5A2
   3
 *A26
 350
-424
+592
   3
 *A27
 350
-426
+594
   3
 *A28
 350
-572
+522
   3
 *A29
 350
-4EF
+5AE
   3
 *A3
 350
-5B8
+563
   3
 *A30
 350
-586
+535
   3
 *A31
 350
-551
+505
   3
 *A32
 350
-557
+403
   3
 *A33
 350
-412
+584
   3
 *A34
 350
-4F1
+5B0
   3
 *A35
 350
-501
+5C0
   3
 *A36
 350
-553
+507
   3
 *A37
 350
-40A
+57C
   3
 *A38
 350
-4F3
+5B2
   3
 *A39
 350
-4F5
+5B4
   3
 *A4
 350
-5BA
+565
   3
 *A40
 350
-537
+4ED
   3
 *A41
 350
-5BE
+56A
   3
 *A42
 350
-530
+4E6
   3
 *A43
 350
-401
+574
   3
 *A44
 350
-4F7
+5B6
   3
 *A45
 350
-59C
+549
   3
 *A46
 350
-50D
+41E
   3
 *A47
 350
-5AC
+559
   3
 *A48
 350
-56E
+405
   3
 *A49
 350
-526
+4DE
   3
 *A5
 350
-57A
+52A
   3
 *A50
 350
-57E
+52E
   3
 *A51
 350
-570
+520
   3
 *A52
 350
-50F
+420
   3
 *A53
 350
-511
+422
   3
 *A54
 350
-410
+582
   3
 *A55
 350
-4D4
+598
   3
 *A56
 350
-555
+509
   3
 *A57
 350
-4DC
+59E
   3
 *A58
 350
-513
+3FD
   3
 *A59
 350
-5BC
+568
   3
 *A6
 350
-41C
+58A
   3
 *A60
 350
-528
+4E0
   3
 *A61
 350
-516
+424
   3
 *A62
 350
-518
+426
   3
 *A63
 350
-3FF
+572
   3
 *A64
 350
-539
+4EF
   3
 *A65
 350
-4F9
+5B8
   3
 *A66
 350
-416
+586
   3
 *A67
 350
-5A4
+551
   3
 *A68
 350
-5AA
+557
   3
 *A69
 350
-4D6
+412
   3
 *A7
 350
-596
+545
   3
 *A70
 350
-53B
+4F1
   3
 *A71
 350
-54D
+501
   3
 *A72
 350
-5A6
+553
   3
 *A73
 350
-59A
+40A
   3
 *A74
 350
-53D
+4F3
   3
 *A75
 350
-53F
+4F5
   3
 *A76
 350
-4FB
+5BA
   3
 *A77
 350
-588
+537
   3
 *A78
 350
-4FF
+5BE
   3
 *A79
 350
-580
+530
   3
 *A8
 350
-54F
+503
   3
 *A80
 350
-541
+401
   3
 *A81
 350
-543
+4F7
   3
 *A82
 350
-4DA
+59C
   3
 *A83
 350
-55B
+50D
   3
 *A84
 350
-4EA
+5AC
   3
 *A85
 350
-5C2
+56E
   3
 *A86
 350
-576
+526
   3
 *A87
 350
-408
+57A
   3
 *A88
 350
-40C
+57E
   3
 *A89
 350
-5C8
+570
   3
 *A9
 350
-52C
+4E2
   3
 *A90
 350
-55D
+50F
   3
 *A91
 350
-55F
+511
   3
 *A92
 350
-414
+410
   3
 *A93
 350
-51C
+4D4
   3
 *A94
 350
-5A8
+555
   3
 *A95
 350
-524
+4DC
   3
 *A96
 350
-561
+513
   3
 *A97
 350
-4FD
+5BC
   3
 *A98
 350
-50B
+41C
   3
 *A99
 350
-578
+528
   0
 DICTIONARY
   5
@@ -24005,7 +24909,7 @@ AcDbDictionary
   0
 XRECORD
   5
-1376
+1546
 102
 {ACAD_REACTORS
 330
@@ -24021,9 +24925,9 @@ AcDbXrecord
  70
     13
  70
-     7
+     9
  70
-   765
+   628
  70
      0
   0
@@ -24049,7 +24953,7 @@ ASEBlockHierarchyIndexRecord
 1001
 DCO15
 1040
--2135689020.0
+-2083690317.0
   0
 DICTIONARY
   5
@@ -24093,7 +24997,7 @@ MAP_RESOURCE_VERSION_MANAGEMENT_DICTIONARY
 1001
 MapGWS
 1000
-C:\ProgramData\Autodesk\C3D 2025\MapCache\gm-terrengGWS.xml
+C:\ProgramData\Autodesk\C3D 2027\MapCache\gm-terrengGWS1797867683.xml
   0
 DICTIONARY
   5
@@ -24122,6 +25026,10 @@ FD8
 02_27_2014-16_53_29
 350
 D6C
+  3
+03_24_2026-11_07_15
+350
+137C
   3
 04_28_2025-16_53_26
 350
@@ -24170,10 +25078,6 @@ D6C
 04_28_2025-18_19_12
 350
 1339
-  3
-04_28_2025-18_36_19
-350
-1375
   3
 04_29_2024-11_19_16
 350
@@ -24234,6 +25138,10 @@ DF3
 12_18_2024-21_14_58
 350
 1247
+  3
+12_21_2026-15_41_22
+350
+1452
   0
 DICTIONARY
   5
@@ -30419,7 +31327,7 @@ AcDbScale
   0
 SCALE
   5
-1206
+153A
 102
 {ACAD_REACTORS
 330
@@ -30433,17 +31341,17 @@ AcDbScale
  70
      0
 300
-1:1
+svv_1:1
 140
 1.0
 141
-0.001
+1.0
 290
      0
   0
 SCALE
   5
-1207
+153B
 102
 {ACAD_REACTORS
 330
@@ -30457,17 +31365,17 @@ AcDbScale
  70
      0
 300
-1:10
+svv_1:2
 140
 1.0
 141
-0.01
+2.0
 290
      0
   0
 SCALE
   5
-1208
+153C
 102
 {ACAD_REACTORS
 330
@@ -30481,127 +31389,7 @@ AcDbScale
  70
      0
 300
-1:20
-140
-1.0
-141
-0.02
-290
-     0
-  0
-SCALE
-  5
-1209
-102
-{ACAD_REACTORS
-330
-10C
-102
-}
-330
-10C
-100
-AcDbScale
- 70
-     0
-300
-1:50
-140
-1.0
-141
-0.05
-290
-     0
-  0
-SCALE
-  5
-120A
-102
-{ACAD_REACTORS
-330
-10C
-102
-}
-330
-10C
-100
-AcDbScale
- 70
-     0
-300
-1:100
-140
-1.0
-141
-0.1
-290
-     0
-  0
-SCALE
-  5
-120B
-102
-{ACAD_REACTORS
-330
-10C
-102
-}
-330
-10C
-100
-AcDbScale
- 70
-     0
-300
-1:200
-140
-1.0
-141
-0.2
-290
-     0
-  0
-SCALE
-  5
-120C
-102
-{ACAD_REACTORS
-330
-10C
-102
-}
-330
-10C
-100
-AcDbScale
- 70
-     0
-300
-1:500
-140
-1.0
-141
-0.5
-290
-     0
-  0
-SCALE
-  5
-120D
-102
-{ACAD_REACTORS
-330
-10C
-102
-}
-330
-10C
-100
-AcDbScale
- 70
-     0
-300
-1:5000
+svv_1:5
 140
 1.0
 141
@@ -30611,7 +31399,7 @@ AcDbScale
   0
 SCALE
   5
-10D
+153D
 102
 {ACAD_REACTORS
 330
@@ -30625,55 +31413,7 @@ AcDbScale
  70
      0
 300
-1:1_2
-140
-1.0
-141
-1.0
-290
-     0
-  0
-SCALE
-  5
-3EB
-102
-{ACAD_REACTORS
-330
-10C
-102
-}
-330
-10C
-100
-AcDbScale
- 70
-     0
-300
-1:1_1
-140
-1.0
-141
-1.0
-290
-     0
-  0
-SCALE
-  5
-11B8
-102
-{ACAD_REACTORS
-330
-10C
-102
-}
-330
-10C
-100
-AcDbScale
- 70
-     0
-300
-1:10_1
+svv_1:10
 140
 1.0
 141
@@ -30683,7 +31423,7 @@ AcDbScale
   0
 SCALE
   5
-11B9
+153E
 102
 {ACAD_REACTORS
 330
@@ -30697,7 +31437,7 @@ AcDbScale
  70
      0
 300
-1:20_1
+svv_1:20
 140
 1.0
 141
@@ -30707,7 +31447,7 @@ AcDbScale
   0
 SCALE
   5
-11BA
+153F
 102
 {ACAD_REACTORS
 330
@@ -30721,7 +31461,7 @@ AcDbScale
  70
      0
 300
-1:50_1
+svv_1:50
 140
 1.0
 141
@@ -30731,7 +31471,7 @@ AcDbScale
   0
 SCALE
   5
-11BB
+1540
 102
 {ACAD_REACTORS
 330
@@ -30745,7 +31485,7 @@ AcDbScale
  70
      0
 300
-1:100_1
+svv_1:100
 140
 1.0
 141
@@ -30755,7 +31495,7 @@ AcDbScale
   0
 SCALE
   5
-11BC
+1541
 102
 {ACAD_REACTORS
 330
@@ -30769,7 +31509,7 @@ AcDbScale
  70
      0
 300
-1:200_1
+svv_1:200
 140
 1.0
 141
@@ -30779,7 +31519,7 @@ AcDbScale
   0
 SCALE
   5
-11BD
+1542
 102
 {ACAD_REACTORS
 330
@@ -30793,31 +31533,7 @@ AcDbScale
  70
      0
 300
-1:400
-140
-1.0
-141
-400.0
-290
-     0
-  0
-SCALE
-  5
-11BE
-102
-{ACAD_REACTORS
-330
-10C
-102
-}
-330
-10C
-100
-AcDbScale
- 70
-     0
-300
-1:500_1
+svv_1:500
 140
 1.0
 141
@@ -30827,7 +31543,7 @@ AcDbScale
   0
 SCALE
   5
-11BF
+1536
 102
 {ACAD_REACTORS
 330
@@ -30841,7 +31557,7 @@ AcDbScale
  70
      0
 300
-1:1000_1
+svv_1:1000
 140
 1.0
 141
@@ -30851,7 +31567,7 @@ AcDbScale
   0
 SCALE
   5
-11C0
+1543
 102
 {ACAD_REACTORS
 330
@@ -30865,11 +31581,59 @@ AcDbScale
  70
      0
 300
-1:5000_1
+svv_1:2000
+140
+1.0
+141
+2000.0
+290
+     0
+  0
+SCALE
+  5
+1544
+102
+{ACAD_REACTORS
+330
+10C
+102
+}
+330
+10C
+100
+AcDbScale
+ 70
+     0
+300
+svv_1:5000
 140
 1.0
 141
 5000.0
+290
+     0
+  0
+SCALE
+  5
+1545
+102
+{ACAD_REACTORS
+330
+10C
+102
+}
+330
+10C
+100
+AcDbScale
+ 70
+     0
+300
+svv_1:10000
+140
+1.0
+141
+10000.0
 290
      0
   0
@@ -31127,7 +31891,7 @@ TABLESTYLE
 102
 {ACAD_XDICTIONARY
 360
-1380
+1550
 102
 }
 102
@@ -37843,7 +38607,7 @@ DictionaryVariables
 280
      0
   1
-1:1_2
+svv_1:1000
   0
 DICTIONARYVAR
   5
@@ -37991,7 +38755,7 @@ DictionaryVariables
   0
 XRECORD
   5
-1377
+1547
 102
 {ACAD_REACTORS
 330
@@ -38391,6 +39155,36 @@ ACAD-D000:409
   0
 XRECORD
   5
+137C
+102
+{ACAD_REACTORS
+330
+23D
+102
+}
+330
+23D
+100
+AcDbXrecord
+280
+     1
+160
+        1774350435
+ 70
+  1214
+  1
+13.8.946.0
+  1
+C3D_946_20250729_1140
+  1
+Autodesk Civil 3D
+  1
+946_20250729_1140
+  1
+ACAD-9100:409
+  0
+XRECORD
+  5
 127E
 102
 {ACAD_REACTORS
@@ -38736,36 +39530,6 @@ AcDbXrecord
      1
 160
         1745864352
- 70
-  1214
-  1
-13.7.765.0
-  1
-C3D_765_20240808_0821
-  1
-Autodesk Civil 3D
-  1
-765_20240808_0821
-  1
-ACAD-8100:409
-  0
-XRECORD
-  5
-1375
-102
-{ACAD_REACTORS
-330
-23D
-102
-}
-330
-23D
-100
-AcDbXrecord
-280
-     1
-160
-        1745865379
  70
   1214
   1
@@ -39229,6 +39993,36 @@ Autodesk Civil 3D
   1
 ACAD-8100:409
   0
+XRECORD
+  5
+1452
+102
+{ACAD_REACTORS
+330
+23D
+102
+}
+330
+23D
+100
+AcDbXrecord
+280
+     1
+160
+        1797867682
+ 70
+  1214
+  1
+13.9.628.0
+  1
+C3D_628_20260228_0612
+  1
+Autodesk Civil 3D
+  1
+628_20260228_0612
+  1
+ACAD-A100:409
+  0
 DICTIONARY
   5
 205
@@ -39351,7 +40145,7 @@ AcDbXrecord
   0
 DICTIONARY
   5
-1380
+1550
 330
 5EE
 100
@@ -39363,7 +40157,7 @@ AcDbDictionary
   3
 ACAD_ROUNDTRIP_2008_TABLESTYLE_CELLSTYLEMAP
 360
-1381
+1551
   0
 DICTIONARY
   5
@@ -39379,7 +40173,7 @@ AcDbDictionary
   3
 ACAD_ROUNDTRIP_2008_TABLESTYLE_CELLSTYLEMAP
 360
-137F
+154F
   0
 DMMAP
   5
@@ -39455,7 +40249,7 @@ Legend
 360
 5F0
  40
-121469.3853658776
+166013.3235104561
 290
      0
 290
@@ -39469,13 +40263,13 @@ Legend
 290
      1
  40
--27645.62622592806
+-27647.89683267051
  40
-4738.061273601095
+895.7833580569458
  40
-42102.38362666339
+42104.65423340583
  40
-28552.89345823994
+32395.17137378409
   1
 
 290
@@ -39923,15 +40717,15 @@ AcDbXrecord
   0
 CELLSTYLEMAP
   5
-1381
+1551
 102
 {ACAD_REACTORS
 330
-1380
+1550
 102
 }
 330
-1380
+1550
 100
 AcDbCellStyleMap
  90
@@ -40569,7 +41363,7 @@ CELLSTYLE_END
   0
 CELLSTYLEMAP
   5
-137F
+154F
 102
 {ACAD_REACTORS
 330
@@ -41515,7 +42309,7 @@ Thumbnail_Data
  94
       891
 310
-89504E470D0A1A0A0000000D4948445200000100000000570803000000DC506BAF00000300504C5445212830FFFFFF2128300000000000000000000000000000000000000000000000000000330000660000990000CC0000FF0033000033330033660033990033CC0033FF0066000066330066660066990066CC0066FF0099
+89504E470D0A1A0A0000000D49484452000001000000007F080300000037AFECF400000300504C5445212830FFFFFF2128300000000000000000000000000000000000000000000000000000330000660000990000CC0000FF0033000033330033660033990033CC0033FF0066000066330066660066990066CC0066FF0099
 310
 000099330099660099990099CC0099FF00CC0000CC3300CC6600CC9900CCCC00CCFF00FF0000FF3300FF6600FF9900FFCC00FFFF3300003300333300663300993300CC3300FF3333003333333333663333993333CC3333FF3366003366333366663366993366CC3366FF3399003399333399663399993399CC3399FF33CC00
 310
@@ -41527,7 +42321,7 @@ FF3366FF6666FF9966FFCC66FFFF9900009900339900669900999900CC9900FF9933009933339933
 310
 FF3366FF3399FF33CCFF33FFFF6600FF6633FF6666FF6699FF66CCFF66FFFF9900FF9933FF9966FF9999FF99CCFF99FFFFCC00FFCC33FFCC66FFCC99FFCCCCFFCCFFFFFF00FFFF33FFFF66FFFF99FFFFCCFFFFFF0000000D0D0D1A1A1A2828283535354343435050505D5D5D6B6B6B787878868686939393A1A1A1AEAEAEBB
 310
-BBBBC9C9C9D6D6D6E4E4E4F1F1F1FFFFFF0000000000000000000000000000000000000000000000000000000000002E4550F10000002D4944415478DAEDC1010D000000C2A0F74F6D0E37A0000000000000000000000000000000000000000000E0C6005757000121799CF00000000049454E44AE4260824260824E44AE42
+BBBBC9C9C9D6D6D6E4E4E4F1F1F1FFFFFF0000000000000000000000000000000000000000000000000000000000002E4550F1000000364944415478DAEDC13101000000C2A0F54F6D0C1FA000000000000000000000000000000000000000000000000000000000000000E06E7F7F0001708A55450000000049454E44AE42
 310
 6082
   0
